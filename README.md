@@ -4,8 +4,8 @@
 
 ## Comparison
 
-|               | neoyaml@0.2.0 | yaml@3.0.0-1 | js-yaml@5.4.1 |
+|               | neoyaml@0.3.0 | yaml@3.0.0-2 | js-yaml@5.6.1 |
 | ------------- | ------------- | ------------ | ------------- |
-| Install Size  | 154.4 kB      | 284.3 kB     | 1.7 MB        |
+| Install Size  | 160.5 kB      | 291.5 kB     | 1.9 MB        |
 | Dependencies  | 0             | 0            | 1             |
 | Module Format | ESM           | ESM          | ESM + CJS     |
